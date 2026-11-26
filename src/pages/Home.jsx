@@ -25,7 +25,6 @@ const Home = () => {
             mensaje: data.get("mensaje"),
         };
 
-        console.log("Formulario enviado:", formDataObject);
         const response = await sendEmail(formDataObject);
 
         if (response.mensaje === "Correo enviado con éxito") {
@@ -107,7 +106,7 @@ const Home = () => {
                     <Box className="md:w-1/2 flex flex-col justify-center items-center uppercase font-bold">
                         <ul className="list-none flex flex-col gap-1 md:text-lg">
                             <li className='flex items-center gap-1'><Mail sx={{ color: "#d82737" }} /> pabloch79@hotmail.com</li>
-                            <li className='flex items-center gap-1'><Phone sx={{ color: "#d82737" }} /> +549 3535 669 619</li>
+                            <li className='flex items-center gap-1'><Phone sx={{ color: "#d82737" }} /> +549 3535 63-3001</li>
                             <li className='flex items-center gap-1'><Place sx={{ color: "#d82737" }} /> Araucanos 2555, X5900 Villa Maria, Córdoba</li>
                         </ul>
                     </Box>
