@@ -31,7 +31,7 @@ const Layout = ({ children }) => {
                 className="whatsapp-float"
                 onClick={() => {
                     const mensaje = generalMensajeWhatsApp();
-                    const telefono = "5493535669619";
+                    const telefono = "5493535633001";
                     const url = `https://wa.me/${telefono}?text=${mensaje}`;
                     window.open(url, '_blank');
 
